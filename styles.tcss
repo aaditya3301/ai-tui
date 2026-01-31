@@ -1,0 +1,155 @@
+/* Clean, minimal theme */
+Screen {
+    background: #1a1a2e;
+}
+
+#app-container {
+    height: 100%;
+    width: 100%;
+}
+
+/* Chat area */
+#chat-scroll {
+    height: 1fr;
+    margin: 0 1;
+    border: round #333;
+    background: #16213e;
+}
+
+#chat-log {
+    padding: 1;
+    height: auto;
+}
+
+/* Messages */
+.message {
+    margin: 0 0 1 0;
+    padding: 1;
+    height: auto;
+}
+
+.user-message {
+    background: #1a1a2e;
+    border-left: wide #4a7c59;
+}
+
+.assistant-message {
+    background: #0f3460;
+    border-left: wide #e94560;
+}
+
+.message-role {
+    text-style: bold;
+    color: #aaa;
+    margin-bottom: 0;
+}
+
+.user-message .message-role {
+    color: #4a7c59;
+}
+
+.assistant-message .message-role {
+    color: #e94560;
+}
+
+.message-content {
+    height: auto;
+    padding-left: 0;
+    color: #eee;
+}
+
+/* Welcome */
+.welcome-message {
+    padding: 2 4;
+    text-align: center;
+    color: #888;
+}
+
+/* Input */
+#input-container {
+    dock: bottom;
+    height: auto;
+    padding: 1;
+    background: #1a1a2e;
+}
+
+#input-box {
+    height: 3;
+    border: round #333;
+    background: #16213e;
+    color: #eee;
+}
+
+#input-box:focus {
+    border: round #e94560;
+}
+
+/* Status bar */
+#status-bar {
+    dock: bottom;
+    height: 1;
+    background: #0f0f23;
+    color: #666;
+    padding: 0 1;
+}
+
+/* Header */
+Header {
+    background: #0f0f23;
+    color: #888;
+}
+
+/* Footer */
+Footer {
+    background: #0f0f23;
+}
+
+FooterKey {
+    background: #0f0f23;
+    color: #666;
+}
+
+FooterKey > .footer-key--key {
+    background: #333;
+    color: #e94560;
+}
+
+/* Model Selection Dialog */
+ModelSelectScreen {
+    align: center middle;
+    background: rgba(0, 0, 0, 0.7);
+}
+
+#model-dialog {
+    width: 50;
+    height: auto;
+    max-height: 70%;
+    background: #16213e;
+    border: round #333;
+    padding: 1 2;
+}
+
+#model-title {
+    text-align: center;
+    text-style: bold;
+    width: 100%;
+    padding: 1;
+    color: #e94560;
+}
+
+#model-list {
+    height: auto;
+    max-height: 12;
+    margin: 1 0;
+    background: #1a1a2e;
+    border: round #333;
+}
+
+#model-list > .option-list--option {
+    padding: 0 2;
+}
+
+#model-list > .option-list--option-highlighted {
+    background: #e94560;
+    color: #fff;
+}
